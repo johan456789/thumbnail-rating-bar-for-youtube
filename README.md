@@ -1,3 +1,13 @@
+To build, visit `build/` and run:
+
+```sh
+python build_packages.py && yes | unzip package-chrome.zip -d package-chrome
+```
+
+This will override the previous build. 
+
+---
+
 <div align="center">
 <img src="https://raw.githubusercontent.com/elliotwaite/thumbnail-rating-bar-for-youtube/master/extension/icons/icon128.png" />
 
